@@ -1,4 +1,4 @@
-Welcome to the Base Django project Setup wiki!
+**Welcome to the Base Django project Setup wiki!**
 
 In this wiki, we are going to see about the configuration needed to send out email in the project. I am using SMTP as Gmail.
 
