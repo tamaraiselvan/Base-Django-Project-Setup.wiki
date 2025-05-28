@@ -1,1 +1,1 @@
-Welcome to the Base-django-project-Setup wiki!
+Welcome to the Base Django Project Wikipedia on the configurations to setup.
